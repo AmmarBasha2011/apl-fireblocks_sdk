@@ -3,7 +3,7 @@
  "package": "fireblocks_sdk",
  "version": "1.0.0",
  "title": "مكتبة fireblocks_sdk للغة APL",
- "description": "مكتبة fireblocks_sdk للغة APL. كلمات عربية للغة APL تلف حزمة fireblocks_sdk.",
+ "description": "واجهة Fireblocks المهجورة لأصول الكريبتو بأسماء عربية: حالات ملكية الرموز غير القابلة للاستبدال.",
  "entry": "fireblocks_sdk_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
